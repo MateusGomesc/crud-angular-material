@@ -1,0 +1,24 @@
+.spacer{
+    flex: 1 1 auto;
+    
+}
+
+.decoration-none{
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: .1s ease-in;
+}
+
+.decoration-none:hover{
+    text-decoration: underline;
+    color: #ddd;
+}
+
+.gap{
+    display: flex;
+    gap: 24px;
+}
